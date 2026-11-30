@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document NEW</title>
+</head>
+<body>
+  <h1>Hello world</h1>
+  <p>{{$name}}</p>
+  <!-- <a href="http://firststeps.test/home">Casa</a> -->
+  <a href="/home">Casa</a>  
+</body>
+</html>
